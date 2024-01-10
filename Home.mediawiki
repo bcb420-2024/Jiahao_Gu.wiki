@@ -2,5 +2,5 @@
 
 __TOC__
 
-== 01 Getting Started & R Refresher ==
-[[01 Getting Started & R Refresher | link text]]
+== 01 General Setup & R Refresher ==
+[[01 General Setup & R Refresher | Link to entries 01-A to 01-E]]
