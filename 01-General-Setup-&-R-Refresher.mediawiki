@@ -1,0 +1,20 @@
+== 01-A: Install and set up Docker ==
+Estimated duration: 1 hour <br/>
+Start: 2024/01/09 14:00 <br/>
+End: 2024/01/10 11:20 
+
+=== Goals ===
+* Install Docker and create image
+
+=== Results ===
+# Docker was installed successfully
+# Image was pulled from `risserlin/bcb420-base-image:latest` (should be winter2024 version)
+# Container can be run using the command `docker run -e PASSWORD=[REDACTED] -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024`
+
+=== Conclusion/Next Steps ===
+Verify the list of packages in the image against the winter2024 version
+
+== 01-B: ==
+Estimated duration: 1 hour <br/>
+Start: <br/>
+End:
