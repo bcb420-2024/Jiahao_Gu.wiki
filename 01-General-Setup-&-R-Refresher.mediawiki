@@ -8,8 +8,8 @@ End: 2024/01/10 11:20
 
 === Results ===
 # Docker was installed successfully
-# Image was pulled from `risserlin/bcb420-base-image:latest` (should be winter2024 version)
-# Container can be run using the command `docker run -e PASSWORD=[REDACTED] -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024`
+# Image was pulled from <code>risserlin/bcb420-base-image:latest</code> (should be winter2024 version)
+# Container can be run using the command <code>docker run -e PASSWORD=[REDACTED] -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024</code>
 
 === Conclusion/Next Steps ===
 Verify the list of packages in the image against the winter2024 version
