@@ -28,7 +28,7 @@ Useful translation table between Python 3 and R:
 {|-
 ! Python !! R 
 |-
-| <code>for i in range(len(x))</code> || <code>for (i in 1:length(x))</code>
+| <code>for i in range(len(x)):</code> || <code>for (i in 1:length(x)){}</code>
 |-
 | <code>np.shape(myMatrix)</code> || <code>dim(myMatrix)</code> 
 |-
