@@ -9,12 +9,28 @@ End: 2024/01/10 11:20
 === Results ===
 # Docker was installed successfully
 # Image was pulled from <code>risserlin/bcb420-base-image:latest</code> (should be winter2024 version)
-# Container can be run using the command <code>docker run -e PASSWORD=[REDACTED] -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024</code>
+# Container can be run using the command <code>docker run -e PASSWORD=[REDACTED] -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024</code>
+# List of packages was verified against winter2024 version
 
 === Conclusion/Next Steps ===
-Verify the list of packages in the image against the winter2024 version
+Refresh knowledge of R by experimenting in the Docker container
 
-== 01-B: ==
-Estimated duration: 1 hour <br/>
-Start: <br/>
-End:
+== 01-B: R refresher ==
+Estimated duration: 6 hours <br/>
+Start: 2024/01/10 12:00 <br/>
+End: 2024/01/XX XX:XX
+
+=== Goals ===
+* Refresh knowledge of R syntax
+
+=== Results ===
+Useful translation table between Python 3 and R:
+{|-
+! Python !! R 
+|-
+| for i in range(len(x)) || for (i in 1:length(x))
+|-
+| np.shape(myMatrix) || dim(myMatrix) 
+|-
+| [x/y for (x,y) in zip(list1,list2)] || list1/list2
+|}
