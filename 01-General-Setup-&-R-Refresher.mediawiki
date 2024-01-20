@@ -28,9 +28,9 @@ Useful translation table between Python 3 and R:
 {|-
 ! Python !! R 
 |-
-| for i in range(len(x)) || for (i in 1:length(x))
+| <code>for i in range(len(x))</code> || <code>for (i in 1:length(x))</code>
 |-
-| np.shape(myMatrix) || dim(myMatrix) 
+| <code>np.shape(myMatrix)</code> || <code>dim(myMatrix)</code> 
 |-
-| [x/y for (x,y) in zip(list1,list2)] || list1/list2
+| <code>[x/y for (x,y) in zip(list1,list2)]</code> || list1/list2</code>
 |}
