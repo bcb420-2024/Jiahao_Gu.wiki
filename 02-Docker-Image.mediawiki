@@ -1,0 +1,18 @@
+== 02 Docker Image ==
+Estimated duration: 1 hour <br/>
+Start: 2024/01/19 19:10 <br/>
+End: 2024/01/19 22:XX 
+
+=== Goals ===
+* Create new Docker image with additional packages
+* Run container and create R notebook according to homework instructions
+
+=== Results ===
+# Created a new image called "newimage" with <code>docker tag risserlin/bcb420-base-image</code>
+## This yielded a copy of the original image with no way to add additional packages
+# Created Dockerfile with commands to install DESeq2 and pheatmap (see repository)
+# New image called myimg:v1 was built using the command <code>docker build ${PWD} -t myimg:v1</code>.
+## <code>-f</code> was not required as the dockerfile was named according to the default (ie "Dockerfile")
+
+=== Conclusion/Next Steps ===
+
