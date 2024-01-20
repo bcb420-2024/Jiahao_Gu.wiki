@@ -32,5 +32,5 @@ Useful translation table between Python 3 and R:
 |-
 | <code>np.shape(myMatrix)</code> || <code>dim(myMatrix)</code> 
 |-
-| <code>[x/y for (x,y) in zip(list1,list2)]</code> || list1/list2</code>
+| <code>[x/y for (x,y) in zip(list1,list2)]</code> || <code>list1/list2</code>
 |}
