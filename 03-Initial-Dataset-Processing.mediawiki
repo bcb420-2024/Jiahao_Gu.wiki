@@ -1,12 +1,10 @@
-== 03 Initial Dataset Processing ==
+== 03-A Dataset selection ==
 Estimated duration: 1 hour <br/>
-Start: 2024/02/06 15:00 <br/>
-End: 
+Start: 2024/02/06 19:00 <br/>
+End: 2024/02/06 20:20
 
 === Goals ===
 * Select a RNA-Seq dataset
-* Load dataset into R
-* Preprocess expression data
 
 === Results ===
 # Chose a dataset: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755 GSE169755]
@@ -14,4 +12,16 @@ End:
 ## Paper notes are included under 00 Paper Notes
 
 === Conclusion/Next Steps ===
+Load the data into R, possibly using the Bioconductor package.
 
+== 03-B Dataset processing ==
+Estimated duration: 3 hours <br/>
+Start: 2024/02/08 09:50 <br/>
+End: 
+
+=== Goals ===
+* Load dataset into R
+* Preprocess expression data according to assignment requirements
+
+=== Results ===
+# 
