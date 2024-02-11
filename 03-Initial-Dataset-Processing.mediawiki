@@ -43,4 +43,5 @@ ensembl_102 <- useEnsembl(biomart = 'genes',
                           version = 102)
 remap_102 <- getBM(attributes = c("external_gene_name", "hgnc_symbol"), 
                 filters=c("hgnc_symbol"), values=hmm, mart=ensembl_102) </pre>
-Attempt 3: output a list of unmapped names and use the HUGO Multi-symbol checker (probably the best)
+
+Attempt 3: output a list of unmapped names and use the [https://www.genenames.org/tools/multi-symbol-checker/ HUGO Multi-symbol checker] (probably the best)
