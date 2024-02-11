@@ -28,20 +28,18 @@ End:
 # There is no record of which samples correspond to which group in the metadata, paper or supplemental information
 # Many of the HGNC symbols appear to be outdated, but it is unclear when this change happened. Several attempts were made at remapping these
 ## Attempt 1: using an alias (this attempt matched 1513 out of 3400 unmapped names, but some names that remained unmapped did actually have HUGO entries)
-<code>BiocManager::install("org.Hs.eg.db")
+##:<pre> BiocManager::install("org.Hs.eg.db")
 library(limma)
 
 alias <- sapply(unmapped, alias2Symbol)
 cleanalias <- unlist(alias, use.names = FALSE)
 remap <- getBM(attributes = c("external_gene_name", "hgnc_symbol"), 
-               filters=c("hgnc_symbol"), values=cleanalias, mart=ensembl)
-</code>
+               filters=c("hgnc_symbol"), values=cleanalias, mart=ensembl) </pre>
 ## Attempt 2: using an older archive (this attempt only matched 354 of 3400 names, and it would be difficult to assign these back to row names)
-<code> 
+##: <pre> 
 ensembl_102 <- useEnsembl(biomart = 'genes', 
                           dataset = 'hsapiens_gene_ensembl',
                           version = 102)
 remap_102 <- getBM(attributes = c("external_gene_name", "hgnc_symbol"), 
-                filters=c("hgnc_symbol"), values=hmm, mart=ensembl_102)
+                filters=c("hgnc_symbol"), values=hmm, mart=ensembl_102) </pre>
 ## Attempt 3: output a list of unmapped names and use the HUGO Multi-symbol checker (probably the best)
-</code>
