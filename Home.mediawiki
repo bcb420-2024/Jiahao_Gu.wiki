@@ -8,5 +8,5 @@ __TOC__
 == 02 Docker Image ==
 [[02 Docker Image | Link to entry 02]]
 
-== 03 Dataset Processing ==
-[[03 Dataset Processing | Link to entries 03-A to 03-C]]
+== 03 Initial Dataset Processing ==
+[[03 Initial Dataset Processing | Link to entries 03-A to 03-C]]
