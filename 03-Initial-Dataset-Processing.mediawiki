@@ -55,7 +55,7 @@ Visualize the original data with plots, then normalize.
 == 03-C Dataset normalization ==
 Estimated duration: 4 hours <br/>
 Start: 2024/02/11 22:00 <br/>
-End: 
+End: 2024/02/13 01:42
 
 === Goals ===
 * Visualize expression data with plots
@@ -63,3 +63,10 @@ End:
 * Format R markdown notebook for submission
 
 === Results ===
+# Filtered data to include only genes with >1 count per million in at least six samples (original authors used 2 samples as cutoff)
+# Plotted boxplot and probability density before and after normalization
+# Also plotted mean-variance plot, BCV plot and MDS plot 
+# Replicates were combined into a single column by taking the mean, and the resulting dataframe was saved as a <code>.rds</code> object
+
+=== Conclusions/Next Steps ===
+Dataset is ready for analysis
