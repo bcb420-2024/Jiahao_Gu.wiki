@@ -64,7 +64,9 @@ End: 2024/02/13 01:42
 
 === Results ===
 # Filtered data to include only genes with >1 count per million in at least six samples (original authors used 2 samples as cutoff)
-# Plotted boxplot and probability density before and after normalization
+# Plotted boxplot and probability density before and after normalization with TMM
+## TMM is the default normalization method for edgeR and is also one of the better-performing approaches
+## Original authors normalized by library size
 # Also plotted mean-variance plot, BCV plot and MDS plot 
 # Replicates were combined into a single column by taking the mean, and the resulting dataframe was saved as a <code>.rds</code> object
 
