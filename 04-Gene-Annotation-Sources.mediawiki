@@ -1,16 +1,26 @@
-The chosen annotation source is the Human Protein Atlas.
+== 04 Gene Annotation Sources ==
+Estimated duration: 1.5 hours <br/>
+Start: 2024/02/26 00:35 <br/>
+End: 2024/02/26 01:40
 
-What sort of data is it? What sort of information does it offer us?
+=== Goals ===
+* Find a gene annotation database and note some relevant details
 
-When and where was is published?
+=== Results ===
+The chosen annotation source is the [https://www.proteinatlas.org/ Human Protein Atlas].
 
-Is this annotation set updated regularly or is it a static source?
+'''What sort of data is it? What sort of information does it offer us?'''
+
+'''When and where was is published?''' 
+The database was first published in August 2005 on the [https://www.proteinatlas.org/ Human Protein Atlas website] and concurrently in ''Molecular and Cell Proteomics'' (Uhlén, M. et al. A Human Protein Atlas for Normal and Cancer Tissues Based on Antibody Proteomics. ''Molecular & Cellular Proteomics'' '''4''', 1920–1932 (2005).). The latest version (v23.0) was published in June 2023. 
+
+'''Is this annotation set updated regularly or is it a static source?'''
 The annotation set undergoes a major update once a year on average, with smaller revisions added as necessary. 
 
-Where can I find this data?
-The data is available on the human protein atlas website (https://www.proteinatlas.org/about/download) as single entries or several smaller databases
+'''Where can I find this data?'''
+The data is available for download on the website (https://www.proteinatlas.org/about/download) as single entries or several smaller databases
 
-How is the data formatted and released? Does it exist in some sort of standard file format?
+'''How is the data formatted and released? Does it exist in some sort of standard file format?'''
 
-What identifiers are associated with these annotations?
+'''What identifiers are associated with these annotations?'''
 Ensembl gene identifiers are associated with the annotations and can be used to search for specific genes of interest. 
