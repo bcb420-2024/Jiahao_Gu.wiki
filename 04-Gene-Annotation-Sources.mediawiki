@@ -23,12 +23,12 @@ The annotation set undergoes a major update once a year on average, with smaller
 
 '''Where can I find this data?'''
 
-The data is available for download on the website (https://www.proteinatlas.org/about/download) as single entries or several smaller databases
+The data is available on the website (https://www.proteinatlas.org/about/download) as single entries or several smaller databases corresponding to sections of the atlas.
 
 '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
 
-Single entries are available in commonly used database entry formats (XML, RDF, TSV and JSON). Full sections of the database can also be downloaded as zipped TSV (tab-separated value) files.  
+Single entries are available for download in commonly used database entry formats (XML, RDF, TSV and JSON). Full sections of the database can also be downloaded as zipped TSV (tab-separated value) files.  
 
 '''What identifiers are associated with these annotations?'''
 
-Ensembl gene IDs are the main identifier associated with the annotations and can be used to directly access or download entries. Depending on completeness of entries, it is also possible to search for annotations based on gene name, gene synonyms, UniProt ID and chromosome position.
+Ensembl gene IDs are the main identifier associated with the annotations and can be used to directly access or download entries. Depending on completeness of entries, it may also be possible to search for annotations based on gene name, gene synonyms, UniProt ID and chromosome position.
