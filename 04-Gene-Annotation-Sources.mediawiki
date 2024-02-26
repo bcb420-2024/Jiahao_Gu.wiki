@@ -11,16 +11,24 @@ The chosen annotation source is the [https://www.proteinatlas.org/ Human Protein
 
 '''What sort of data is it? What sort of information does it offer us?'''
 
+The Human Protein Atlas contains comprehensive annotations for human protein-coding genes. Annotations include characteristics such as subcellular localization, tissue specificity and disease involvement. The atlas is subdivided into 12 sections, each of which contains additional relevant information about genes of interest. For example, the pathology section includes information on prognosis associated with a gene in different types of cancer. 
+
 '''When and where was is published?''' 
-The database was first published in August 2005 on the [https://www.proteinatlas.org/ Human Protein Atlas website] and concurrently in ''Molecular and Cell Proteomics'' (Uhlén, M. et al. A Human Protein Atlas for Normal and Cancer Tissues Based on Antibody Proteomics. ''Molecular & Cellular Proteomics'' '''4''', 1920–1932 (2005).). The latest version (v23.0) was published in June 2023. 
+
+The database was first published in August 2005 on the [https://www.proteinatlas.org/ Human Protein Atlas website] and concurrently in a journal (Uhlén, M. et al. A Human Protein Atlas for Normal and Cancer Tissues Based on Antibody Proteomics. ''Molecular & Cellular Proteomics'' '''4''', 1920–1932 (2005).). The latest version (v23.0) was published in June 2023. 
 
 '''Is this annotation set updated regularly or is it a static source?'''
+
 The annotation set undergoes a major update once a year on average, with smaller revisions added as necessary. 
 
 '''Where can I find this data?'''
+
 The data is available for download on the website (https://www.proteinatlas.org/about/download) as single entries or several smaller databases
 
 '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
 
+Single entries are available in commonly used database entry formats (XML, RDF, TSV and JSON). Full sections of the database can also be downloaded as zipped TSV (tab-separated value) files.  
+
 '''What identifiers are associated with these annotations?'''
-Ensembl gene identifiers are associated with the annotations and can be used to search for specific genes of interest. 
+
+Ensembl gene IDs are the main identifier associated with the annotations and can be used to directly access or download entries. Depending on completeness of entries, it is also possible to search for annotations based on gene name, gene synonyms, UniProt ID and chromosome position.
