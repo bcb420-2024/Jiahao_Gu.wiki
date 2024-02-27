@@ -7,28 +7,28 @@ End: 2024/02/26 01:40
 * Find a gene annotation database and note some relevant details
 
 === Results ===
-The chosen annotation source is the [https://www.proteinatlas.org/ Human Protein Atlas].
+The chosen annotation source is the [https://www.ncbi.nlm.nih.gov/snp/ Single Nucleotide Polymorphism database].
 
 '''What sort of data is it? What sort of information does it offer us?'''
 
-The Human Protein Atlas contains comprehensive annotations for human protein-coding genes. Annotations include characteristics such as subcellular localization, tissue specificity and disease involvement. The atlas is subdivided into 12 sections, each of which contains additional relevant information about genes of interest. For example, the pathology section includes information on prognosis associated with a gene in different types of cancer. 
+dbSNP contains comprehensive annotations for variations in human genes. Although the database is named for SNPs, it also includes other types of genetic variation (for example short tandem repeats). Beyond variations at the molecular level, a range of annotations from allele frequency to gene function and association with diseases may also be included.
 
 '''When and where was is published?''' 
 
-The database was first published in August 2005 on the [https://www.proteinatlas.org/ Human Protein Atlas website] and concurrently in a journal (Uhlén, M. et al. A Human Protein Atlas for Normal and Cancer Tissues Based on Antibody Proteomics. ''Molecular & Cellular Proteomics'' '''4''', 1920–1932 (2005).). The latest version (v23.0) was published in June 2023. 
+The database was first published in 1998 and concurrently in a journal (Sherry, S. T., Ward, M. & Sirotkin, K. dbSNP—Database for Single Nucleotide Polymorphisms and Other Classes of Minor Genetic Variation. ''Genome Res.'' '''9''', 677–679 (1999).). The latest version (build 156) was published in Jan 2023. 
 
 '''Is this annotation set updated regularly or is it a static source?'''
 
-The annotation set undergoes a major update once a year on average, with smaller revisions added as necessary. 
+New builds are released from time to time, generally every 1-2 years on average. 
 
 '''Where can I find this data?'''
 
-The data is available on the website (https://www.proteinatlas.org/about/download) as single entries or several smaller databases corresponding to sections of the atlas.
+The data is available through the database's URL (https://www.ncbi.nlm.nih.gov/snp). Queries can also be made via an API.
 
 '''How is the data formatted and released? Does it exist in some sort of standard file format?'''
 
-Single entries are available for download in commonly used database entry formats (XML, RDF, TSV and JSON). Full sections of the database can also be downloaded as zipped TSV (tab-separated value) files.  
+The database is stored on NCBI servers and can be queried through the web interface or through an API. Entries can be downloaded in commonly-used formats such as FASTA, XML and TSV. Sections of the database can also be downloaded in JSON or VCF formats, although creating a local copy is not straightforward considering its size.
 
 '''What identifiers are associated with these annotations?'''
 
-Ensembl gene IDs are the main identifier associated with the annotations and can be used to directly access or download entries. Depending on completeness of entries, it may also be possible to search for annotations based on gene name, gene synonyms, UniProt ID and chromosome position.
+Variation IDs are the main identifier associated with the annotations and can be used to directly find entries. Chromosome position of the gene and gene name can also be used to search for annotations.
