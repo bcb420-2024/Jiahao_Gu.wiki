@@ -1,1 +1,13 @@
-A
+== 05-A Differential Expression ==
+Estimated duration: 6 hours <br/>
+Start: 2024/02/29 09:36 <br/>
+End: 2024/03/XX XX:XX
+
+=== Goals ===
+* Identify differentially expressed genes in normalized dataset
+* Visualize the results and highlight genes of interest
+
+=== Results ===
+
+
+=== Conclusion/Next Steps ===
