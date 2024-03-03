@@ -8,6 +8,9 @@ End: 2024/03/XX XX:XX
 * Visualize the results and highlight genes of interest
 
 === Results ===
-
+# It was noticed that GLMFit normally takes counts data as the input (instead of CPM). The normalized data from assignment 1 was corrected to output this dataframe instead.
+# Selecting robust=TRUE generally yields lower FDR values, as does legacy=FALSE when using GLMQLFit.
+## The common dispersion is quite high, so GLMQLFit may not be as appropriate as GLMFit using a regular negative binomial model.
+## FDR values from using GLMQLFit are generally between 0.1-0.2, with 0 genes having FDR < 0.05
 
 === Conclusion/Next Steps ===
