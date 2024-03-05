@@ -1,7 +1,7 @@
 == 06 G:Profiler ==
-Estimated duration: 1.5 hours <br/>
+Estimated duration: 1 hour <br/>
 Start: 2024/03/05 16:35 <br/>
-End: 2024/03/05 
+End: 2024/03/05 16:55
 
 === Goals ===
 * Use G:Profiler to run an enrichment analysis
