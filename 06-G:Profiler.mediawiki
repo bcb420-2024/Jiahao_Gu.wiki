@@ -28,10 +28,10 @@ Answers to homework questions are as follows:
 
 '''Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?'''
 
-
+Some of the results were changed by limiting the query to smaller datasets, yielding more specific annotations. The top descriptors are now "antigen processing and presentation" from GO, "immunoregulatory interactions between lymphoid and non-lymphoid cell" from reactome.   
 
 '''Which of the 4 ovarian cancer expression subtypes do you think this list represents?'''
 
-This list likely represents the "none" type. 
+This list likely represents the "none" type since the affected genes are all involved in immune regulation, suggesting that immune escape is a key feature of this cancer expression subtype. Ovarian cancers with BRCA1 and/or BRCA2 mutations should demonstrate a closer association with DNA repair-related terms considering that BRCA1/2 is primarily involved in dsDNA break repair.
 
 '''Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?'''
