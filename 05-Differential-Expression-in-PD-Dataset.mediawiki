@@ -1,7 +1,7 @@
 == 05-A Differential Expression ==
 Estimated duration: 6 hours <br/>
 Start: 2024/02/29 09:36 <br/>
-End: 2024/03/XX XX:XX
+End: 2024/03/07 22:40
 
 === Goals ===
 * Identify differentially expressed genes in normalized dataset
@@ -12,5 +12,22 @@ End: 2024/03/XX XX:XX
 # Selecting robust=TRUE generally yields lower FDR values, as does legacy=FALSE when using GLMQLFit.
 ## The common dispersion is quite high, so GLMQLFit may not be as appropriate as GLMFit using a regular negative binomial model.
 ## FDR values from using GLMQLFit are generally between 0.1-0.2, with 0 genes having FDR < 0.05
+
+=== Conclusion/Next Steps ===
+Run thresholded ORA on identified genes and tidy up figures for report
+
+== 05-B Thresholded ORA ==
+Estimated duration: 6 hours <br/>
+Start: 2024/03/08 08:50 <br/>
+End: 2024/03/XX XX:XX
+
+=== Goals ===
+* Connect up/downregulated genes to physiological function
+* Compare results to original paper
+
+=== Results ===
+# g:profiler appears to perform multiple hypothesis correction again - worth trying both p-value top hits (329 genes) and FDR top hits (32 genes)
+# GO:BP, Reactome and WikiPathways provides biological process information; GO:CC and HPA provide cellular localization information; GO:MF appears to be the only set providing molecular function annotations
+# 
 
 === Conclusion/Next Steps ===
