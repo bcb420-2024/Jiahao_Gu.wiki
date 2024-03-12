@@ -29,5 +29,8 @@ End: 2024/03/12 09:10
 # g:profiler appears to perform multiple hypothesis correction again - worth trying both p-value top hits (329 genes) and FDR top hits (32 genes)
 # GO:BP, Reactome and WikiPathways provides biological process information; GO:CC and HPA provide cellular localization information; GO:MF appears to be the only set providing molecular function annotations
 # Many of the same pathways were identified in this analysis compared to the original paper
+## Genes related to immune signalling, ion transport and amine synthesis/degradation are enriched
+## Genes controlling GPCR function and ECM interactions are also enriched in this analysis but not specifically discussed in the original paper - worth discussing these in the report
 
 === Conclusion/Next Steps ===
+Tidy up notebook and check that it compiles
