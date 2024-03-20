@@ -1,16 +1,18 @@
 == 07 GSEA ==
 Estimated duration: 1 hour <br/>
 Start: 2024/03/19 22:25 <br/>
-End: 2024/03/19 
+End: 2024/03/19 23:49
 
 === Goals ===
 * Run GSEA comparing mesenchymal and immunoreactive ovarian cancer ranked gene lists
 
 === Results ===
-# Explain the reasons for using each of the above parameters.
-# What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? 
+GSEA was run using the provided ranked list of genes in GSEA 4.3.3. The geneset used was the April 2, 2023 version of <code>Human_GOBP_AllPathways_no_GO_iea</code>
 
-For each of the genesets answer the below questions:
-What is its pvalue, ES, NES and FDR associated with it.
-How many genes in its leading edge?
-What is the top gene associated with this geneset.
+''Explain the reasons for using each of the above parameters''
+
+
+''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?''
+Top gene set for mesenchymal cell type is "hallmark epithelial mesenchymal transition" with ES = 0.8658, NES = 2.553, p-value = 0.000 and FDR = 0.000. There are 1023 genes in its leading edge and the top gene is FBN1
+
+Top gene set for immunoactive cell type is "hallmark interferon-alpha response", with ES = -0.8561, NES = -2.933, p-value = 0.000 and FDR = 0.000. There are 1187 genes in its leading edge and the top gene is PROCR
