@@ -16,3 +16,9 @@ __TOC__
 
 == 05 Differential Expression in PD Dataset ==
 [[05 Differential Expression in PD Dataset | Link to entries 05-A to 05-B]]
+
+== 06 G:profiler ==
+[[06 G:profiler | Link to entry 06]]
+
+== 07 GSEA ==
+[[07 GSEA | Link to entry 07]]
