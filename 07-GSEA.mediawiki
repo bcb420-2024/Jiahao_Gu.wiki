@@ -7,12 +7,12 @@ End: 2024/03/19 23:49
 * Run GSEA comparing mesenchymal and immunoreactive ovarian cancer ranked gene lists
 
 === Results ===
-GSEA was run using the provided ranked list of genes in GSEA 4.3.3. The geneset used was the April 2, 2023 version of <code>Human_GOBP_AllPathways_no_GO_iea</code>
+GSEA was run using the provided ranked list of genes in GSEA 4.3.3. The geneset used was the April 2, 2023 version of <code>Human_GOBP_AllPathways_no_GO_iea</code>. Geneset permutation was set to 2000 and geneset sizes between 15-200 genes.
 
-''Explain the reasons for using each of the above parameters''
+'''Explain the reasons for using each of the above parameters'''
+The geneset size was restricted to between 15 and 200 genes in order to obtain specific information without encountering substantial background noise. Setting a higher maximum would yield more general terms (for example "immune response" instead of "interferon response") which are not as informative. Reducing the lower bound would increase the number of false positives since very small genesets (2-5 genes) are more likely to be enriched purely by chance. Geneset permutation was set to 2000 to provide a more robust estimate of the mean expected enrichment score for normalization purposes.
 
-
-''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?''
+'''What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?'''
 Top gene set for mesenchymal cell type is "hallmark epithelial mesenchymal transition" with ES = 0.8658, NES = 2.553, p-value = 0.000 and FDR = 0.000. There are 1023 genes in its leading edge and the top gene is FBN1
 
 Top gene set for immunoactive cell type is "hallmark interferon-alpha response", with ES = -0.8561, NES = -2.933, p-value = 0.000 and FDR = 0.000. There are 1187 genes in its leading edge and the top gene is PROCR
