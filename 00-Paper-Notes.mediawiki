@@ -1,24 +1,75 @@
-= Week 1 =
 == Five Pillars of Computational Reproducibility == 
+Citation:
+
+Notes/thoughts: 
 
 == Reproducibility ==
+Citation:
 
-= Week 3 =
+Notes/thoughts:
+* Workflow managers can help with reproducibility, but must be portable and efficient
+** Improvements in available computing power might make the latter point less important over time
+* Publishing pipelines could make workflows more accessible, especially since analyses might be similar in many cases
+* While maintaining a reproducible environment is obviously important, the accessibility point is under-appreciated
+** Relating to Docker, the desktop app does make starting a container much simpler (I recently realized that containers from previous sessions can be restarted from the menu instead of starting a new one with Powershell every time). Compliance to standard practices is much less of a chore when the software is intuitive to use even for beginners
 
-= Week 4 =
+== RNA Sequencing - The Teenage Years ==
+Citation:
 
-== Week 5 ==
+Notes/thoughts: 
 
-== Week 6 ==
+== Normalization Methods ==
+Citation:
 
-== Week 7 ==
+Notes/thoughts: 
 
-== Week 8 ==
+== TMM Normalization == 
+Citation: 
 
-== Week 9 ==
+Notes/thoughts:
+* At time of publication, there were many different methods for normalizing data
+** These methods include library size, RPKM, length, etc and each have drawbacks. For example, library size normalization can be problematic if there is just more RNA in the experimental sample, reducing the proportional signal from normal genes
+** Use of different standards for normalization affects reproducibility and makes comparing results somewhat harder
+* Should use Poisson distribution for technical replicates and negative binomial for biological replicates
+* TMM uses trimmed M (fold change) and A (absolute level) values to calculate the weighted average
+** Default is to discard upper + lower 30% of M and 5% of A
+* Simulation results show that this dramatically reduces false positives relative to Poisson-LR or Poisson-Exact test approaches.
 
-== Week 10 ==
+== EdgeR DESeq == 
+Citation:
 
-== Week 11 ==
+Notes/thoughts: 
 
-== Week 12 ==
+== EdgeR Jan 2024 Update ==
+Citation:
+
+Notes/thoughts: 
+
+== DESeq2 Protocol == 
+Citation:
+
+Notes/thoughts: 
+
+== Impact of outdated gene annotations on pathway enrichment analysis ==
+Citation:
+
+Notes/thoughts:
+* Annotation complexity has increased in recent years with more "parent" (ie broader) and "children" (ie narrower) terms
+* Improvements in sequencing technology also means that sequencing and annotation data is more complete and accurate nowadays
+* updated databases better capture functional significance on DE genes as a result
+** This is something that can be kept in mind when reading older papers - some of the identified genes/pathways originally thought to be non-significant may actually turn out to be significant when compared against similar analyses being done in 2024. 
+
+== Towards a gold Standard for Benchmarking Gene Set Enrichment Analysis ==
+Citation:
+
+Notes/thoughts:
+* 3 generations of differential expression analysis: ORA, GSEA, network-based (current)
+** ORA evaluates based on gene score only, while GSEA combines gene scores into a geneset score
+** Network-based analysis is emerging and evaluates changes in a network context - should be useful for avoiding a reductionist approach, especially important in biological systems where cell-level physiology often involves more than the sum of its parts
+* ORA shows overrepresented terms while GSEA shows if elements of gene set accumulate at the top/bottom of ordered expression vector
+* The null hypothesis can be competitive (one vs background) or self-contained (no comparison to background).
+
+== GSEA original publication == 
+
+== Enrichment map pipeline == 
+
