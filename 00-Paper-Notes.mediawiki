@@ -1,11 +1,11 @@
-== Week 1 ==
-Five Pillars of Computational Reproducibility
+= Week 1 =
+== Five Pillars of Computational Reproducibility == 
 
-Reproducibility
+== Reproducibility ==
 
-== Week 3 ==
+= Week 3 =
 
-== Week 4 ==
+= Week 4 =
 
 == Week 5 ==
 
