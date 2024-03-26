@@ -8,3 +8,6 @@ End: 2024/03/XX
 * Perform non-thresholded GSEA
 
 === Results ===
+# Pulled new Docker image with GSEA using <code>docker pull risserlin/em_base_image</code>
+
+=== Conclusions/Next steps ===
