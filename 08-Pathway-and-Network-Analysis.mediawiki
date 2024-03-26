@@ -9,5 +9,16 @@ End: 2024/03/XX
 
 === Results ===
 # Pulled new Docker image with GSEA using <code>docker pull risserlin/em_base_image</code>
+# Get ranked list of genes with:
+<pre>
+options(scipen=200) # suppresses scientific notation
+out <- hits$table
+out$names <- rownames(out)
+out <- out[,c(6,4)]
+sink(file="~/projects/rank_pval.rnk")
+print.data.frame(out, row.names=FALSE)
+sink()
+</pre>
+
 
 === Conclusions/Next steps ===
