@@ -1,1 +1,10 @@
 == 08-A Non-Thresholded GSEA == 
+Estimated duration: 6 hours <br/>
+Start: 2024/03/26 09:46 <br/>
+End: 2024/03/XX
+
+=== Goals ===
+* Retrieve ranked set of genes from the Assignment 2 notebook
+* Perform non-thresholded GSEA
+
+=== Results ===
