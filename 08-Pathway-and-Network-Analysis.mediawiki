@@ -8,8 +8,8 @@ End: 2024/03/XX
 * Perform non-thresholded GSEA
 
 === Results ===
-# Pulled new Docker image with GSEA using <code>docker pull risserlin/em_base_image</code>
-# Get ranked list of genes with:
+* Pulled new Docker image with GSEA using <code>docker pull risserlin/em_base_image</code>
+* Get ranked list of genes with:
 <pre>
 options(scipen=200) # suppresses scientific notation
 out <- hits$table
@@ -23,7 +23,7 @@ out <- out[,c(6,4)]
 colnames(out) <- c("GeneNames", "rank")
 write.table(out, file="~/projects/rank_pval.rnk", sep="\t", row.names=FALSE, quote=FALSE)
 </pre>
-# GSEA application is somewhat picky with file formats - ranked gene list must have columns named "GeneNames" and "rank". 
+* GSEA application is somewhat picky with file formats - ranked gene list must have columns named "GeneNames" and "rank". 
 
 
 === Conclusions/Next steps ===
