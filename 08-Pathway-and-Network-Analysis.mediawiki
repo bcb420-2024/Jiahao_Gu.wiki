@@ -15,10 +15,15 @@ options(scipen=200) # suppresses scientific notation
 out <- hits$table
 out$names <- rownames(out)
 out <- out[,c(6,4)]
-sink(file="~/projects/rank_pval.rnk")
-print.data.frame(out, row.names=FALSE)
-sink()
+# file format with sink() was not compatible with GSEA
+# sink(file="~/projects/rank_pval.rnk")
+# print.data.frame(out, row.names=FALSE)
+# sink()
+
+colnames(out) <- c("GeneNames", "rank")
+write.table(out, file="~/projects/rank_pval.rnk", sep="\t", row.names=FALSE, quote=FALSE)
 </pre>
+# GSEA application is somewhat picky with file formats - ranked gene list must have columns named "GeneNames" and "rank". 
 
 
 === Conclusions/Next steps ===
