@@ -23,7 +23,8 @@ out <- out[,c(6,4)]
 colnames(out) <- c("GeneNames", "rank")
 write.table(out, file="~/projects/rank_pval.rnk", sep="\t", row.names=FALSE, quote=FALSE)
 </pre>
-* Ran GSEA preranked in desktop app using default parameters (15 < geneset size < 500), classic enrichment statistic, no_collapse
+* Ran GSEA preranked in desktop app using default parameters (15 < geneset size < 500), classic enrichment statistic
+** Annotation source used is <code>Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol</code> GMT file from the Bader Lab repository 
 ** GSEA application is somewhat picky with file formats - ranked gene list must have columns named "GeneNames" and "rank". 
 
 
