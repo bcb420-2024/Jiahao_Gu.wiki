@@ -9,6 +9,7 @@ End: 2024/03/XX
 
 === Results ===
 * Pulled new Docker image with GSEA using <code>docker pull risserlin/em_base_image</code>
+* Start new container with <code>docker run -e PASSWORD=abcd -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/em_base_image</code>
 * Get ranked list of genes with:
 <pre>
 options(scipen=200) # suppresses scientific notation
