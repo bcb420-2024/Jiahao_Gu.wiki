@@ -26,7 +26,8 @@ write.table(out, file="~/projects/rank_pval.rnk", sep="\t", row.names=FALSE, quo
 </pre>
 * Ran GSEA preranked in desktop app using default parameters (15 < geneset size < 500), classic enrichment statistic
 ** Annotation source used is <code>Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol</code> GMT file from the Bader Lab repository 
-** GSEA application is somewhat picky with file formats - ranked gene list must have columns named "GeneNames" and "rank". 
+** GSEA application is somewhat picky with file formats - ranked gene list must have columns named "GeneNames" and "rank".
+* <code>fgsea</code> is in fact fast - GSEA runtime is only 5.436 s with 1000 permutations compared to several minutes using the desktop app 
 
 
 === Conclusions/Next steps ===
