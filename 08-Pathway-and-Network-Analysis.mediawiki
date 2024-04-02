@@ -1,7 +1,7 @@
 == 08-A Non-Thresholded GSEA == 
 Estimated duration: 6 hours <br/>
 Start: 2024/03/26 09:46 <br/>
-End: 2024/03/XX
+End: 2024/03/31 21:00
 
 === Goals ===
 * Retrieve ranked set of genes from the Assignment 2 notebook
@@ -15,14 +15,15 @@ End: 2024/03/XX
 options(scipen=200) # suppresses scientific notation
 out <- hits$table
 out$names <- rownames(out)
-out <- out[,c(6,4)]
+out$rank <- -log10(out$PValue)*out$logFC
+out <- out[,c(6,7)]
 # file format with sink() was not compatible with GSEA
 # sink(file="~/projects/rank_pval.rnk")
 # print.data.frame(out, row.names=FALSE)
 # sink()
 
 colnames(out) <- c("GeneNames", "rank")
-write.table(out, file="~/projects/rank_pval.rnk", sep="\t", row.names=FALSE, quote=FALSE)
+write.table(out, file="~/projects/rank_combined.rnk", sep="\t", row.names=FALSE, quote=FALSE)
 </pre>
 * Ran GSEA preranked in desktop app using default parameters (15 < geneset size < 500), classic enrichment statistic
 ** Annotation source used is <code>Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol</code> GMT file from the Bader Lab repository 
