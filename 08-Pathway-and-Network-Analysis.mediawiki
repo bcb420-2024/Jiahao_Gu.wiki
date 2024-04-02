@@ -30,5 +30,18 @@ write.table(out, file="~/projects/rank_combined.rnk", sep="\t", row.names=FALSE,
 ** GSEA application is somewhat picky with file formats - ranked gene list must have columns named "GeneNames" and "rank".
 * <code>fgsea</code> is in fact fast - GSEA runtime is only 5.436 s with 1000 permutations compared to several minutes using the desktop app 
 
+=== Conclusions/Next steps ===
+GSEA was successfully performed with results stored locally. The tsv files will be used for enrichment mapping in the next step.
+
+== 08-B Enrichment Map == 
+Estimated duration: 4 hours <br/>
+Start: 2024/04/02 10:05 <br/>
+End: 2024/04/02
+
+=== Goals ===
+* Produce enrichment map with Cytoscape
+* Analyze results
+
+=== Results ===
 
 === Conclusions/Next steps ===
