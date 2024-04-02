@@ -44,6 +44,11 @@ End: 2024/04/02
 
 === Results ===
 * Installed EnrichmentMap, AutoAnnotate, WordCloud and ClusterMaker from Cytoscape app store
-
+* Loaded data to create initial enrichment map - nodes are clustering too tightly, although they can be moved
+** Some alternative layouts are available in the layouts tab. Circular, for example, is visually cleaner
+* Installed Legend Creator to add legend to network
+** Note: Cytoscape needs to be running with no sessions initiated for the install to complete automatically
+* 
 
 === Conclusions/Next steps ===
+Write up R notebook with figures, and submit Assignment 3
