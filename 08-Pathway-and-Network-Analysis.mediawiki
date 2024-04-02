@@ -43,5 +43,7 @@ End: 2024/04/02
 * Analyze results
 
 === Results ===
+* Installed EnrichmentMap, AutoAnnotate, WordCloud and ClusterMaker from Cytoscape app store
+
 
 === Conclusions/Next steps ===
