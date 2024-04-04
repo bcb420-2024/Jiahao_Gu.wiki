@@ -1,10 +1,16 @@
 == Five Pillars of Computational Reproducibility == 
-Citation:
+Citation: Ziemann, M., Poulain, P. & Bora, A. The five pillars of computational reproducibility: bioinformatics and beyond. ''Brief Bioinform'' '''24''', bbad375 (2023).
 
 Notes/thoughts: 
+* End-to-end automation is important, and output should be stored if manual steps are unavoidable. Set seed if using RNG.
+* Reduce steps needed (e.g. by wrapping everything in a command)
+* Literate coding is important: comment code and keep proper documentation, including software/hardware requirements and open source data
+** From experience, writing documentation in a way that others understand can be quite difficult since the author usually conceptualizes and structures code in a way that makes intuitive sense to themselves
+* Environment control for versioning can be achieved with containers
+* Journals should play a part in validating submitted code
 
-== Reproducibility ==
-Citation:
+== Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers ==
+Citation: Wratten, L., Wilm, A. & Göke, J. Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers. ''Nat Methods'' '''18''', 1161–1168 (2021).
 
 Notes/thoughts:
 * Workflow managers can help with reproducibility, but must be portable and efficient
@@ -59,8 +65,8 @@ Notes/thoughts:
 * updated databases better capture functional significance on DE genes as a result
 ** This is something that can be kept in mind when reading older papers - some of the identified genes/pathways originally thought to be non-significant may actually turn out to be significant when compared against similar analyses being done in 2024. 
 
-== Towards a gold Standard for Benchmarking Gene Set Enrichment Analysis ==
-Citation:
+== Towards a Gold Standard for Benchmarking Gene Set Enrichment Analysis ==
+Citation: Geistlinger, L. ''et al.'' Toward a gold standard for benchmarking gene set enrichment analysis. ''Brief Bioinform'' '''22''', 545–556 (2021).
 
 Notes/thoughts:
 * 3 generations of differential expression analysis: ORA, GSEA, network-based (current)
