@@ -24,8 +24,8 @@ Citation:
 
 Notes/thoughts: 
 
-== Normalization Methods ==
-Citation:
+== Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions ==
+Citation: Evans, C., Hardin, J. & Stoebel, D. M. Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. ''Brief Bioinf.'' '''19''', 776–792 (2018).
 
 Notes/thoughts: 
 
