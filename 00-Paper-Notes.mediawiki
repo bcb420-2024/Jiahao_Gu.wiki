@@ -29,8 +29,8 @@ Citation:
 
 Notes/thoughts: 
 
-== TMM Normalization == 
-Citation: 
+== A scaling normalization method for differential expression analysis of RNA-seq data == 
+Citation: Robinson, M. D. & Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data. ''Genome Biology'' '''11''', R25 (2010).
 
 Notes/thoughts:
 * At time of publication, there were many different methods for normalizing data
@@ -42,14 +42,37 @@ Notes/thoughts:
 * Simulation results show that this dramatically reduces false positives relative to Poisson-LR or Poisson-Exact test approaches.
 
 == EdgeR DESeq == 
-Citation:
+Citation: Anders, S. ''et al.'' Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. ''Nat Protoc'' '''8''', 1765–1786 (2013).
 
-Notes/thoughts: 
+Notes/thoughts:
+* Parametric assumptions allow inference of parameters like change in expression
+* Negative binomial (NB) is a natural extension of Poisson distribution and can analyze arbitrarily complex experimental designs
+* Includes a &phi;<sub>g</sub> term (square root is BCV) that measures overdispersion
+** Estimating this biological variation is therefore critical
+* DESeq and edgeR both operate on a feature table, but edgeR moderates feature dispersions towards trended mean ("trended dispersion") while DESeq takes max{tagwise, trended}
+* DESeq also uses relative log(expression) while edgeR uses TMM to normalize
+** Consequently DESeq is less powerful but also less sensitive to outliers than edgeR
+* Analyzing differential expression of isoforms remains difficult, especially if short reads are used
+** Some methods have been developed to counter this problem, such as Bitseq/CuffDiff, but there is no standard yet
+* Technical replicates reduce technical variability
+** Example of technical variability is when the sequencing instrument produces different counts on different days from the same sample
+** this '''does not highlight if result is reproducible'''
+* Even without technical replicates, the dispersion can be "guessed" or estimated from housekeeping genes, but obviously this is not ideal
+* A design matrix is necessary for >2 group comparisons, can be stored as metadata for FASTQ processing
+* edgeR can filter poor reads (not aligned, ambiguous, etc)
+* Processed data should be examined with a variety of plots, most commonly the MvA plot
+** this is slightly different for DESeq (which uses log(average read count) on the x-axis) and edgeR (which uses log(CPM)). 
+* Smoke test: p-value histogram should have sharp peaks at both ends and relatively constant floor in the middle. 
 
 == EdgeR Jan 2024 Update ==
-Citation:
+Citation: Chen, Y., Chen, L., Lun, A. T. L., Baldoni, P. L. & Smyth, G. K. edgeR 4.0: powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets. 2024.01.21.576131 Preprint at https://doi.org/10.1101/2024.01.21.576131 (2024).
 
 Notes/thoughts: 
+* Compatibility with fractional counts and better QLM for smaller counts implemented
+** This would have been very helpful with my dataset, where many of the counts were quite small
+* Estimating dispersion is difficult, and maximum likelihood approach tends to underestimate
+* <code>glmFit</code>, <code>glmLRT</code> are likelihood ratio tests. Calling <code>glmQLFTest</code> then performs a quasi-F-test
+* v4.0 corrects QL for bias, which is useful for scRNA-seq since small counts can lead to overestimates
 
 == DESeq2 Protocol == 
 Citation:
@@ -57,7 +80,7 @@ Citation:
 Notes/thoughts: 
 
 == Impact of outdated gene annotations on pathway enrichment analysis ==
-Citation:
+Citation: Wadi, L., Meyer, M., Weiser, J., Stein, L. D. & Reimand, J. Impact of outdated gene annotations on pathway enrichment analysis. ''Nat Methods'' '''13''', 705–706 (2016).
 
 Notes/thoughts:
 * Annotation complexity has increased in recent years with more "parent" (ie broader) and "children" (ie narrower) terms
