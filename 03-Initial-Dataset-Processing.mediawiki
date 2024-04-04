@@ -9,7 +9,7 @@ End: 2024/02/06 20:20
 === Results ===
 # Chose a dataset: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755 GSE169755]
 ## Citation for paper: Zaccaria, A. et al. Multiomic Analyses of Dopaminergic Neurons Isolated from Human Substantia Nigra in Parkinson’s Disease: A Descriptive and Exploratory Study. Cell Mol Neurobiol 42, 2805–2818 (2022).
-## Paper notes are included under 00 Paper Notes
+## Paper notes are included under [00 Paper Notes | Paper Notes]
 
 === Conclusion/Next Steps ===
 Load the data into R, possibly using the GEOquery package.
@@ -24,9 +24,9 @@ End: 2024/02/11 21:02
 * Preprocess expression data according to assignment requirements
 
 === Results ===
-#[1] Loaded dataset into R
-#[2] There is no record of which samples correspond to which group in the metadata, paper or supplemental information
-#[3] Many of the HGNC symbols appear to be outdated, but it is unclear when this change happened. Several attempts were made at remapping these
+* Loaded dataset into R
+* There is no record of which samples correspond to which group in the metadata, paper or supplemental information
+* Many of the HGNC symbols appear to be outdated, but it is unclear when this change happened. Several attempts were made at remapping these
 
 Attempt 1: using an alias (this attempt matched 1513 out of 3400 unmapped names, but some names that remained unmapped did actually have HUGO entries)
 <pre> BiocManager::install("org.Hs.eg.db") 
@@ -47,7 +47,7 @@ remap_102 <- getBM(attributes = c("external_gene_name", "hgnc_symbol"),
 
 Attempt 3: output a list of unmapped names and use the [https://www.genenames.org/tools/multi-symbol-checker/ HUGO Multi-symbol checker] (this approach was ultimately adopted and yielded 24788 unique mappings out of 26785 gene names)
 
-#[4] One-to-many mappings were resolved through checking for alternative identifiers, then checking if there is a matching HGNC symbol, then arbitrarily selecting one of the HGNC symbols in that order of preference. Many-to-one mappings were resolved by summing up the rows. 
+* One-to-many mappings were resolved through checking for alternative identifiers, then checking if there is a matching HGNC symbol, then arbitrarily selecting one of the HGNC symbols in that order of preference. Many-to-one mappings were resolved by summing up the rows. 
 
 === Conclusion/Next Steps ===
 Visualize the original data with plots, then normalize.
