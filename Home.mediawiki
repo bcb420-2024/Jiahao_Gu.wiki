@@ -2,6 +2,9 @@
 
 __TOC__
 
+== 00 Paper Notes ==
+[[00 Paper Notes | Link to entry 00]]
+
 == 01 General Setup & R Refresher ==
 [[01 General Setup & R Refresher | Link to entries 01-A to 01-B]]
 
@@ -22,3 +25,6 @@ __TOC__
 
 == 07 GSEA ==
 [[07 GSEA | Link to entry 07]]
+
+== 08 Pathway and network analysis ==
+[[08 Pathway and network analysis | Link to entry 08]]
