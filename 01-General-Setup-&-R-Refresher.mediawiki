@@ -33,4 +33,8 @@ Useful translation table between Python 3 and R:
 | <code>np.shape(myMatrix)</code> || <code>dim(myMatrix)</code> 
 |-
 | <code>[x/y for (x,y) in zip(list1,list2)]</code> || <code>list1/list2</code>
+|-
+| <code>df[df["A"] > 0] </code> || <code>subset(df, df$A > 0)</code>
+|-
+| <code>df.sort_values("A", ascending=False)</code> || <code>df[order(df$A, decreasing=TRUE),]</code>
 |}
