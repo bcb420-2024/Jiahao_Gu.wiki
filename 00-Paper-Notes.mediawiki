@@ -41,7 +41,7 @@ Notes/thoughts:
 ** Default is to discard upper + lower 30% of M and 5% of A
 * Simulation results show that this dramatically reduces false positives relative to Poisson-LR or Poisson-Exact test approaches.
 
-== EdgeR DESeq == 
+== Count-based differential expression analysis of RNA sequencing data using R and Bioconductor == 
 Citation: Anders, S. ''et al.'' Count-based differential expression analysis of RNA sequencing data using R and Bioconductor. ''Nat Protoc'' '''8''', 1765–1786 (2013).
 
 Notes/thoughts:
@@ -64,7 +64,7 @@ Notes/thoughts:
 ** this is slightly different for DESeq (which uses log(average read count) on the x-axis) and edgeR (which uses log(CPM)). 
 * Smoke test: p-value histogram should have sharp peaks at both ends and relatively constant floor in the middle. 
 
-== EdgeR Jan 2024 Update ==
+== edgeR 4.0: powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets ==
 Citation: Chen, Y., Chen, L., Lun, A. T. L., Baldoni, P. L. & Smyth, G. K. edgeR 4.0: powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets. 2024.01.21.576131 Preprint at https://doi.org/10.1101/2024.01.21.576131 (2024).
 
 Notes/thoughts: 
@@ -98,7 +98,7 @@ Notes/thoughts:
 * ORA shows overrepresented terms while GSEA shows if elements of gene set accumulate at the top/bottom of ordered expression vector
 * The null hypothesis can be competitive (one vs background) or self-contained (no comparison to background).
 
-== GSEA original publication ==
+== Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles ==
 Citation: Subramanian, A. ''et al.'' Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. ''Proceedings of the National Academy of Sciences'' '''102''', 15545–15550 (2005).
 
 Notes/thoughts:
