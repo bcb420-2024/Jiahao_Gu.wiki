@@ -98,7 +98,22 @@ Notes/thoughts:
 * ORA shows overrepresented terms while GSEA shows if elements of gene set accumulate at the top/bottom of ordered expression vector
 * The null hypothesis can be competitive (one vs background) or self-contained (no comparison to background).
 
-== GSEA original publication == 
+== GSEA original publication ==
+Citation: Subramanian, A. ''et al.'' Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. ''Proceedings of the National Academy of Sciences'' '''102''', 15545–15550 (2005).
+
+Notes/thoughts:
+* GSEA aims to solve:
+**# Focusing on top/bottom n genes can yield either no genes or a very long list of genes
+**# scRNA-seq can miss some biologically significant pathways
+* Essentially tests if genes in set S are randomly distributed
+* Enrichment score keeps a tally and increases when gene n is in S, decreases when gene n is not in S
+** Normalize maximum with respect to geneset size
+* Nominal p-value calculated relative to H0 and adjusted with multiple hypothesis testing
+* Leading edge is all genes before n<sub>max ES</sub> and largely accounts for the signal
+* Permutations can increase variability if there are no replicates
+* Was effective at identifying differences between AML and ALL, similarities between lung cancer datasets
+** performed better than single gene analysis
+* Overall, GSEA focuses on genesets and not genes, which helps to boost correlated signals and is compatible with a wide range of genesets 
 
 == Enrichment map pipeline == 
 
