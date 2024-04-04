@@ -19,10 +19,23 @@ Notes/thoughts:
 * While maintaining a reproducible environment is obviously important, the accessibility point is under-appreciated
 ** Relating to Docker, the desktop app does make starting a container much simpler (I recently realized that containers from previous sessions can be restarted from the menu instead of starting a new one with Powershell every time). Compliance to standard practices is much less of a chore when the software is intuitive to use even for beginners
 
-== RNA Sequencing - The Teenage Years ==
-Citation:
+== RNA sequencing: the teenage years ==
+Citation: Stark, R., Grzelak, M. & Hadfield, J. RNA sequencing: the teenage years. ''Nat Rev Genet'' '''20''', 631–656 (2019).
 
-Notes/thoughts: 
+Notes/thoughts:
+* Usually "RNA-sequencing analysis" refers to differential gene enrichment analysis
+* New sequencing technology is enabling long reads and direct sequencing (= long read without need for cDNA library, preserves polyA tail)
+** direct sequencing can also preserve epigenetic information
+* Long reads (>1kb) are desirable because short reads map to short segments and cannot distinguish between alternative splicing variants
+** also can skip PCR in some cases
+* Short-read is robust and high-throughput while long read needs to reread a long sequence to ensure accuracy (which takes longer)
+** sample quality also becomes much more important
+* Sample preparation bias is a factor (e.g. some RNAs don't have a poly-A tail so oligo-dT purification misses them)
+** Should consider desired data, e.g. if 5' end is more important then biotinylate 5' cap and pull down w/ streptavidin to enrich
+* rRNAs should be removed (many ways to do this)
+* Post-analysis pipeline is align+assemble &rarr; quantify &rarr; normalize &rarr; model
+* Can also use single cell sequencing for individual cell states, spatially-resolved sequencing for RNA distribution, nascent RNA-seq for investigating processing, ribosome profiling for probing translation
+* Has other uses apart from DGE, for example studying secondary structure and RNA interactions with protein
 
 == Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions ==
 Citation: Evans, C., Hardin, J. & Stoebel, D. M. Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. ''Brief Bioinf.'' '''19''', 776–792 (2018).
@@ -75,7 +88,7 @@ Notes/thoughts:
 * v4.0 corrects QL for bias, which is useful for scRNA-seq since small counts can lead to overestimates
 
 == DESeq2 Protocol == 
-Citation:
+Citation: Love, M. I., Huber, W. & Anders, S. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. ''Genome Biology'' '''15''', 550 (2014).
 
 Notes/thoughts: 
 * DESeq2 operates on un-normalized counts - useful since it automates pre-processing
