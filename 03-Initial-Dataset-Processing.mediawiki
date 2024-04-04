@@ -9,7 +9,7 @@ End: 2024/02/06 20:20
 === Results ===
 # Chose a dataset: [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755 GSE169755]
 ## Citation for paper: Zaccaria, A. et al. Multiomic Analyses of Dopaminergic Neurons Isolated from Human Substantia Nigra in Parkinson’s Disease: A Descriptive and Exploratory Study. Cell Mol Neurobiol 42, 2805–2818 (2022).
-## Paper notes are included under [00 Paper Notes | Paper Notes]
+## Paper notes are included under [[00 Paper Notes | Paper Notes]]
 
 === Conclusion/Next Steps ===
 Load the data into R, possibly using the GEOquery package.
