@@ -78,6 +78,15 @@ Notes/thoughts:
 Citation:
 
 Notes/thoughts: 
+* DESeq2 operates on un-normalized counts - useful since it automates pre-processing
+* The pipeline is broadly import &rarr; pre-filtering &rarr; set control/experiment groups &rarr; <code>DESeq</code>
+** Setting control/experiment groups (same as "design matrix" in edgeR) is quite important since DESeq2 defaults to alphabetical order if not specified
+** Technical replicates can also be collapsed prior to analysis
+** Output is a table containing DE analysis results (e.g. log(FC), p-value, adjusted p-value, etc.)
+* Can transform count data using variance stabilizing transform (VST) or regularized logarithm (rlog), rlog takes longer
+** VST reduces SD at lower counts
+* Compatible with a wide range of functionalities (PCA, LRT, interaction analysis, etc.)
+* Underlying model is somewhat similar to edgeR and also employs an overdispersion term.  
 
 == Impact of outdated gene annotations on pathway enrichment analysis ==
 Citation: Wadi, L., Meyer, M., Weiser, J., Stein, L. D. & Reimand, J. Impact of outdated gene annotations on pathway enrichment analysis. ''Nat Methods'' '''13''', 705–706 (2016).
