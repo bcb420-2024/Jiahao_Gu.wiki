@@ -18,7 +18,7 @@ Refresh knowledge of R by experimenting in the Docker container
 == 01-B: R refresher ==
 Estimated duration: 6 hours <br/>
 Start: 2024/01/10 12:00 <br/>
-End: 2024/01/XX XX:XX
+End: 2024/01/23 16:00 (but realistically there is no end - constantly learning how to write better R code throughout the semester)
 
 === Goals ===
 * Refresh knowledge of R syntax
