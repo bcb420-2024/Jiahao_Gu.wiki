@@ -58,6 +58,18 @@ Notes/thoughts:
 Citation: Evans, C., Hardin, J. & Stoebel, D. M. Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions. ''Brief Bioinf.'' '''19''', 776–792 (2018).
 
 Notes/thoughts: 
+* There are many types of normalization (by library size, by sequencing depth, etc)
+* Number of reads is usually random and total reads may differ, so we cannot compare raw read coounts
+* If a few genes are differentially expresses, the remaining read counts should not be altered by normalization
+** Total mRNA should increase, and normalization methods showing the decreased proportion of non-DE genes as a fall in expression would be incorrect
+* Global shift in expression may be missed since there appears to be no relative change after library size normalization
+** Library size normalization assumes same total expression
+* Normalization by distribution/testing assumes DE/non-DE genes have the same technical and confounding effects
+* Normalization by controls assumes that controls behave the same as genes when sequenced
+** Example is a spike-in control or housekeeping genes
+** Spike-in controls are actually not as reliable as thought and produce mixed results
+* DESeq, TMM both perform quite well in simulations in terms of FDR across scenarios
+* Oracle has the lowest mean squared error for fold change, but DESeq/TMM are not bad either, especially when a low proportion (< 0.25) of genes are differentially expressed.
 
 == A scaling normalization method for differential expression analysis of RNA-seq data == 
 Citation: Robinson, M. D. & Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data. ''Genome Biology'' '''11''', R25 (2010).
