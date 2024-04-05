@@ -154,5 +154,8 @@ Notes/thoughts:
 ** performed better than single gene analysis
 * Overall, GSEA focuses on genesets and not genes, which helps to boost correlated signals and is compatible with a wide range of genesets 
 
-== Enrichment map pipeline == 
+== Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap == 
+Citation: Reimand, J. ''et al.'' Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. ''Nat Protoc'' '''14''', 482–517 (2019).
+
+Notes/thoughts:
 
