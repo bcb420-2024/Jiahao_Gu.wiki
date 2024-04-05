@@ -158,4 +158,21 @@ Notes/thoughts:
 Citation: Reimand, J. ''et al.'' Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. ''Nat Protoc'' '''14''', 482–517 (2019).
 
 Notes/thoughts:
-
+* Problem: The gene list obtained from experiment is usually large and needs to be summarized into something more easily interpretable
+* Solution: Pathway enrichment analysis
+** Advantages include improved statistical power, possibility of integrating multiomic data, and ease of interpretation/communication (also good for comparative analysis)
+** Limitations include bias towards known pathways, presence of multifunctional genes and need for multiple strong signals. 
+* Workflow goes from experimental gene list &rarr; enrichment analysis &rarr; enrichment mapping &rarr; visualization and interpretation
+* Enrichment analysis can be thresholded or non-thresholded (covered in more detail in other papers)
+** thresholded is not necessarily inferior - some data is naturally binary (e.g. binding vs no binding to probe)
+** use ranked tests if meaningful ranks can be extracted (e.g. differential expression), otherwise use non-ranked
+** GSEA is better for whole genome analyses, g:profiler for non-whole genome
+* Usually exact tests are better than permutations since they are quick, easy to compute and accurate
+** permutations are still useful if experiment is limited by lack of biological variability
+* The final product (an enrichment map) is useful for (1) validating results, (2) highlighting affected processes that were previously unknown and (3) identifying the most important changes in a physiological context
+* Use of annotation set does play a part - important to consider possible bias when choosing annotation sources and what to include/exclude (e.g. whether to use IEA)
+** Databases include gene ontology, KEGG, MSigDB and various meta-databases such as WikiPathways
+* Some interesting tools are available for specific purposes, for example GREAT for analyzing DNA regions and topology-aware methods like CePa for more informative networks
+* General thoughts on protocol and Cytoscape in particular:
+** The default legend is not so visually appealing, sometimes even cluttered
+** Would be nice if nodes without connections could be auto-sorted into an independent region or positioned near existing nodes by broad biological function
