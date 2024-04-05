@@ -1,3 +1,20 @@
+== Multiomic Analyses of Dopaminergic Neurons Isolated from Human Substantia Nigra in Parkinson’s Disease: A Descriptive and Exploratory Study ==
+Citation: Zaccaria, A. ''et al.'' Multiomic Analyses of Dopaminergic Neurons Isolated from Human Substantia Nigra in Parkinson’s Disease: A Descriptive and Exploratory Study. ''Cell Mol Neurobiol'' '''42''', 2805–2818 (2022).
+
+
+Notes/thoughts:
+* Data available on GEO (GSE169755) and was used for Assignments 1-3 
+* Utilizes both transciptomics and proteomics to analyze dopaminergic neurons in healthy vs Parkinson's Disease (PD) patients
+* Samples obtained post-mortem by laser microdissection, followed by proteomic analysis and RNA extraction for RNA-seq
+** Extensive neuron loss meant that multiple tissue samples were required for PD
+* Results broadly align with previous research, uncovering dysregulation in genes like LRP2, PNMT and the pro-inflammatory CXCR4, all of which have previously been reported in literature
+** Inflammation in particular has been established to play a causal role in PD
+* Downregulation of ALDH1 and CBLN1 was also reported, suggesting a link between dopamine synthesis/metabolism and pathogenic mechanisms of PD
+* Overall the correlation between proteomic and transcriptomic analyses was low, and few genes were consistently identified across both analyses
+** Genes in common included CST3 and CBLN1, both of which have neuroprotective effects
+* Samples obtained from autopsy may have already undergone physiological changes in expression resulting from brain death
+** This is especially relevant to proteins involved in maintaining membrane potential since depolarization is widespread during brain death
+
 == Five Pillars of Computational Reproducibility == 
 Citation: Ziemann, M., Poulain, P. & Bora, A. The five pillars of computational reproducibility: bioinformatics and beyond. ''Brief Bioinform'' '''24''', bbad375 (2023).
 
